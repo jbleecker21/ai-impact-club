@@ -1,0 +1,140 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Sessions — AI Impact Club</title>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=JetBrains+Mono:ital,wght@0,400;0,500;0,700;1,400&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="assets/terminal.css" />
+<style>
+  .decks{display:grid;grid-template-columns:repeat(3,1fr);border-left:1px solid var(--line);border-top:1px solid var(--line)}
+  .deck{border-right:1px solid var(--line);border-bottom:1px solid var(--line);padding:20px;display:flex;flex-direction:column;transition:background .12s steps(2)}
+  .deck:hover{background:var(--panel)}
+  .slide{aspect-ratio:16/10;border:1px solid var(--line-2);background:
+      repeating-linear-gradient(0deg,transparent 0 22px,rgba(255,255,255,.03) 22px 23px);
+    position:relative;overflow:hidden;display:flex;flex-direction:column;justify-content:flex-end;padding:16px}
+  .slide::before{content:"";position:absolute;top:14px;left:14px;width:38%;height:8px;background:var(--line-2)}
+  .slide::after{content:"";position:absolute;top:30px;left:14px;width:22%;height:6px;background:var(--line)}
+  .slide .big{font-family:"Archivo Black";font-size:clamp(20px,2.4vw,30px);color:var(--hi);text-transform:uppercase;letter-spacing:-.02em;line-height:.95;position:relative;z-index:1}
+  .slide .pg{position:absolute;top:14px;right:14px;font-size:10px;color:var(--dim);letter-spacing:.1em;background:var(--bg);padding:2px 5px;border:1px solid var(--line)}
+  .deck .meta{display:flex;justify-content:space-between;font-size:11px;color:var(--dim);letter-spacing:.06em;margin-top:16px}
+  .deck h3{font-family:"Archivo Black";font-size:18px;color:var(--hi);margin-top:10px;line-height:1.1;text-transform:none;letter-spacing:-.01em}
+  .deck p{font-size:12.5px;color:var(--dim);margin-top:8px;flex:1;line-height:1.55}
+  .deck .foot{display:flex;justify-content:space-between;align-items:center;margin-top:16px;font-size:11px;color:var(--dim);letter-spacing:.08em}
+  .deck:hover .arw{transform:translate(3px,-3px);color:var(--hi)}
+  @media(max-width:900px){.decks{grid-template-columns:repeat(2,1fr)}}
+  @media(max-width:600px){.decks{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<div class="shell">
+  <div class="statusbar" data-r>
+    <span>[ SYS ] aiclub.bowdoin.edu — /sessions</span>
+    <span>ARCHIVE: slide decks &nbsp;|&nbsp; FORMAT: .key / .pdf<span class="blink">_</span></span>
+    <span>2026 · BRUNSWICK ME</span>
+  </div>
+
+  <nav data-r style="animation-delay:.05s">
+    <a class="brand" href="index.html">
+      <div class="logo-slot">logo</div>
+      <div><b>AI IMPACT CLUB</b><div class="path">/usr/bowdoin/ai</div></div>
+    </a>
+    <div class="navlinks">
+      <a href="about.html">about</a>
+      <a href="news.html">news</a>
+      <a href="sessions.html" class="active">sessions</a>
+      <a href="ethical-blogs.html">blogs</a>
+      <a href="the-game.html">game</a>
+      <a href="leaders.html">leaders</a>
+    </div>
+    <a class="nav-join" href="https://bowdoin.campusgroups.com/bowdoinai/home/" target="_blank" rel="noopener">JOIN<span class="c">_</span></a>
+  </nav>
+
+  <main>
+    <section class="pagehead" data-r style="animation-delay:.1s">
+      <div class="ph-prompt">$ open <span class="cmd">/sessions/decks/*</span><span class="cur"></span></div>
+      <h1 class="ph-title">THE<br/><span class="out">DECKS.</span></h1>
+      <p class="ph-sub"><span class="k">// </span>Every meeting is a working session — a slideshow presentation on one corner of the AI landscape, then an argument about it. The decks live here so you can catch up on what you missed or revisit the one that stuck.</p>
+    </section>
+
+    <div class="dir-head"><span>ls /sessions — 6 decks archived</span><span>most recent first</span></div>
+
+    <div class="decks">
+      <a class="deck" href="#">
+        <div class="slide"><div class="big">Prompting<br/>as a skill</div><span class="pg">18 slides</span></div>
+        <div class="meta"><span>S06 · 2026·07·01</span><span>◆ deck</span></div>
+        <h3>Prompting as a Real Skill</h3>
+        <p>Why "just ask better" is doing a lot of work — patterns that reliably get more out of a model.</p>
+        <div class="foot"><span>view deck</span><span class="arw">↗</span></div>
+      </a>
+      <a class="deck" href="#">
+        <div class="slide"><div class="big">Jobs &amp;<br/>the shift</div><span class="pg">24 slides</span></div>
+        <div class="meta"><span>S05 · 2026·06·24</span><span>◆ deck</span></div>
+        <h3>The Workforce Shift</h3>
+        <p>Where AI augments, where it replaces, and how to read the job market that's forming underneath us.</p>
+        <div class="foot"><span>view deck</span><span class="arw">↗</span></div>
+      </a>
+      <a class="deck" href="#">
+        <div class="slide"><div class="big">How models<br/>actually work</div><span class="pg">21 slides</span></div>
+        <div class="meta"><span>S04 · 2026·06·17</span><span>◆ deck</span></div>
+        <h3>Under the Hood</h3>
+        <p>Tokens, weights, and why a chatbot "hallucinates" — the mental model, minus the math.</p>
+        <div class="foot"><span>view deck</span><span class="arw">↗</span></div>
+      </a>
+      <a class="deck" href="#">
+        <div class="slide"><div class="big">Bias in<br/>the machine</div><span class="pg">16 slides</span></div>
+        <div class="meta"><span>S03 · 2026·06·10</span><span>◆ deck</span></div>
+        <h3>Bias &amp; Fairness</h3>
+        <p>Where bias enters the pipeline, who it lands on, and what "fair" even means here.</p>
+        <div class="foot"><span>view deck</span><span class="arw">↗</span></div>
+      </a>
+      <a class="deck" href="#">
+        <div class="slide"><div class="big">AI in<br/>the classroom</div><span class="pg">19 slides</span></div>
+        <div class="meta"><span>S02 · 2026·06·03</span><span>◆ deck</span></div>
+        <h3>AI &amp; Academic Work</h3>
+        <p>The honest version of the "is this cheating?" conversation — and how to use the tools well.</p>
+        <div class="foot"><span>view deck</span><span class="arw">↗</span></div>
+      </a>
+      <a class="deck" href="#">
+        <div class="slide"><div class="big">Why this<br/>club exists</div><span class="pg">12 slides</span></div>
+        <div class="meta"><span>S01 · 2026·05·27</span><span>◆ deck</span></div>
+        <h3>Kickoff: The Case</h3>
+        <p>The founding session — the argument for meeting AI with fluency instead of fear.</p>
+        <div class="foot"><span>view deck</span><span class="arw">↗</span></div>
+      </a>
+    </div>
+  </main>
+
+  <footer>
+    <div class="foot">
+      <div>
+        <div class="logo-slot" style="margin-bottom:14px">logo</div>
+        <h4>AI IMPACT CLUB</h4>
+        <p>Educating &amp; preparing the Bowdoin community for the rise of artificial intelligence.</p>
+        <p style="margin-top:14px;color:var(--dimmer)">// Bowdoin College · Brunswick, Maine</p>
+      </div>
+      <div><div class="colhead">sections</div>
+        <ul><li><a href="about.html">about</a></li><li><a href="news.html">news</a></li><li><a href="sessions.html">sessions</a></li><li><a href="ethical-blogs.html">blogs</a></li></ul>
+      </div>
+      <div><div class="colhead">more</div>
+        <ul><li><a href="the-game.html">the game</a></li><li><a href="leaders.html">leaders</a></li><li><a href="https://bowdoin.campusgroups.com/bowdoinai/home/" target="_blank" rel="noopener">join ↗</a></li></ul>
+      </div>
+      <div><div class="colhead">enlist</div>
+        <a class="btn btn-primary" style="box-shadow:4px 4px 0 #333" href="https://bowdoin.campusgroups.com/bowdoinai/home/" target="_blank" rel="noopener">JOIN ▸</a>
+      </div>
+    </div>
+    <div class="copyline">
+      <span>© 2026 AI IMPACT CLUB — ALL SYSTEMS NOMINAL</span>
+      <span>type: Archivo Black / JetBrains Mono</span>
+      <span>EOF<span class="blink">_</span></span>
+    </div>
+  </footer>
+</div>
+
+<div class="crt" aria-hidden="true"></div>
+<div class="cursor" aria-hidden="true"><span class="cur-box"></span></div>
+<script src="assets/terminal.js"></script>
+</body>
+</html>

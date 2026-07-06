@@ -1,0 +1,145 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Ethical Blogs — AI Impact Club</title>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=JetBrains+Mono:ital,wght@0,400;0,500;0,700;1,400&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="assets/terminal.css" />
+<style>
+  .feature{border:1px solid var(--line);background:var(--panel);display:grid;grid-template-columns:1fr 260px;margin-top:0}
+  .feature .body{padding:34px 30px;border-right:1px solid var(--line)}
+  .feature .flag{font-size:11px;color:var(--hi);letter-spacing:.2em;text-transform:uppercase;margin-bottom:16px;display:flex;align-items:center;gap:9px}
+  .feature .flag::before{content:"✎";color:var(--dim)}
+  .feature h2{font-family:"Archivo Black";font-size:clamp(26px,3.6vw,44px);color:var(--hi);line-height:1;letter-spacing:-.02em;text-transform:none}
+  .feature p{font-size:14.5px;color:var(--dim);margin-top:16px;line-height:1.65;max-width:58ch}
+  .feature .read{margin-top:22px;display:inline-flex;align-items:center;gap:10px;font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:var(--hi)}
+  .feature:hover .read .arw{transform:translate(3px,-3px)}
+  .feature .side{padding:26px 22px;display:flex;flex-direction:column;gap:20px}
+  .feature .side .row .lbl{font-size:10px;color:var(--dim);letter-spacing:.14em;text-transform:uppercase}
+  .feature .side .row .v{font-size:14px;color:var(--fg);margin-top:6px}
+
+  .essays{border-top:1px solid var(--line);margin-top:0}
+  .essay{display:grid;grid-template-columns:60px 1fr 150px;gap:24px;padding:24px 8px;border-bottom:1px solid var(--line);align-items:baseline;transition:background .12s steps(2),padding .18s steps(3)}
+  .essay:hover{background:var(--panel);padding-left:22px}
+  .essay .no{font-family:"Archivo Black";font-size:20px;color:var(--dimmer)}
+  .essay:hover .no{color:var(--hi)}
+  .essay h3{font-family:"Archivo Black";font-size:clamp(19px,2.2vw,26px);color:var(--hi);line-height:1.08;letter-spacing:-.01em;text-transform:none}
+  .essay:hover h3{text-decoration:underline;text-underline-offset:4px;text-decoration-thickness:2px}
+  .essay p{font-size:13px;color:var(--dim);margin-top:9px;line-height:1.6;max-width:66ch}
+  .essay .m{font-size:11px;color:var(--dim);letter-spacing:.06em;text-align:right;white-space:nowrap}
+  .essay .m .wc{color:var(--fg);display:block;margin-bottom:6px}
+  @media(max-width:820px){.feature{grid-template-columns:1fr}.feature .body{border-right:none;border-bottom:1px solid var(--line)}.essay{grid-template-columns:40px 1fr;gap:14px}.essay .m{grid-column:2;text-align:left}}
+</style>
+</head>
+<body>
+<div class="shell">
+  <div class="statusbar" data-r>
+    <span>[ SYS ] aiclub.bowdoin.edu — /essays</span>
+    <span>FORMAT: 700–900 words &nbsp;|&nbsp; TOPIC: ethics<span class="blink">_</span></span>
+    <span>2026 · BRUNSWICK ME</span>
+  </div>
+
+  <nav data-r style="animation-delay:.05s">
+    <a class="brand" href="index.html">
+      <div class="logo-slot">logo</div>
+      <div><b>AI IMPACT CLUB</b><div class="path">/usr/bowdoin/ai</div></div>
+    </a>
+    <div class="navlinks">
+      <a href="about.html">about</a>
+      <a href="news.html">news</a>
+      <a href="sessions.html">sessions</a>
+      <a href="ethical-blogs.html" class="active">blogs</a>
+      <a href="the-game.html">game</a>
+      <a href="leaders.html">leaders</a>
+    </div>
+    <a class="nav-join" href="https://bowdoin.campusgroups.com/bowdoinai/home/" target="_blank" rel="noopener">JOIN<span class="c">_</span></a>
+  </nav>
+
+  <main>
+    <section class="pagehead" data-r style="animation-delay:.1s">
+      <div class="ph-prompt">$ less <span class="cmd">/essays/ethics/*.md</span><span class="cur"></span></div>
+      <h1 class="ph-title">ETHICS<br/><span class="out">IN PROSE.</span></h1>
+      <p class="ph-sub"><span class="k">// </span>Short, argued essays — 700 to 900 words each — on the questions AI raises that don't have clean answers. Bias, labor, authorship, truth, power. Written to be read in one sitting and disagreed with over coffee.</p>
+    </section>
+
+    <div class="dir-head"><span>cat /essays/featured</span><span>6 essays · new drops periodically</span></div>
+
+    <a class="feature" href="#">
+      <div class="body">
+        <div class="flag">Featured essay</div>
+        <h2>Placeholder: the essay title goes here, in the author's own words</h2>
+        <p>The opening lines of the essay preview here — enough to set the stakes and pull a reader in. These pieces are written by club members to be genuine arguments, not summaries: a claim, a defense, and an honest reckoning with the strongest counter-argument. Real essays land in this slot.</p>
+        <span class="read">Read the essay <span class="arw">↗</span></span>
+      </div>
+      <div class="side">
+        <div class="row"><div class="lbl">Author</div><div class="v">Jackson</div></div>
+        <div class="row"><div class="lbl">Length</div><div class="v">~850 words</div></div>
+        <div class="row"><div class="lbl">Read time</div><div class="v">4 min</div></div>
+        <div class="row"><div class="lbl">Filed</div><div class="v">2026 · 07</div></div>
+      </div>
+    </a>
+
+    <div class="dir-head" style="margin-top:44px"><span>ls /essays — archive</span><span>sorted: newest first</span></div>
+    <div class="essays">
+      <a class="essay" href="#">
+        <span class="no">05</span>
+        <div><h3>Placeholder: who owns what a model writes?</h3><p>On authorship, credit, and the strange new question of what it means to "write" something with a machine in the loop.</p></div>
+        <div class="m"><span class="wc">820 words</span>by Jackson · 2026·06·26</div>
+      </a>
+      <a class="essay" href="#">
+        <span class="no">04</span>
+        <div><h3>Placeholder: the cost of convenience</h3><p>What we quietly give up — attention, judgment, friction — every time we let a model do the thinking for us.</p></div>
+        <div class="m"><span class="wc">760 words</span>by Jackson · 2026·06·19</div>
+      </a>
+      <a class="essay" href="#">
+        <span class="no">03</span>
+        <div><h3>Placeholder: whose labor trained this?</h3><p>The invisible people behind the dataset, and why "it learned from the internet" is not a clean answer.</p></div>
+        <div class="m"><span class="wc">890 words</span>by Jackson · 2026·06·12</div>
+      </a>
+      <a class="essay" href="#">
+        <span class="no">02</span>
+        <div><h3>Placeholder: can a biased tool be used fairly?</h3><p>Separating bias in the model from bias in how we choose to deploy it — and why both matter.</p></div>
+        <div class="m"><span class="wc">710 words</span>by Jackson · 2026·06·05</div>
+      </a>
+      <a class="essay" href="#">
+        <span class="no">01</span>
+        <div><h3>Placeholder: what we owe the truth</h3><p>When a machine can generate anything convincingly, the burden of verification shifts — to us.</p></div>
+        <div class="m"><span class="wc">830 words</span>by Jackson · 2026·05·29</div>
+      </a>
+    </div>
+  </main>
+
+  <footer>
+    <div class="foot">
+      <div>
+        <div class="logo-slot" style="margin-bottom:14px">logo</div>
+        <h4>AI IMPACT CLUB</h4>
+        <p>Educating &amp; preparing the Bowdoin community for the rise of artificial intelligence.</p>
+        <p style="margin-top:14px;color:var(--dimmer)">// Bowdoin College · Brunswick, Maine</p>
+      </div>
+      <div><div class="colhead">sections</div>
+        <ul><li><a href="about.html">about</a></li><li><a href="news.html">news</a></li><li><a href="sessions.html">sessions</a></li><li><a href="ethical-blogs.html">blogs</a></li></ul>
+      </div>
+      <div><div class="colhead">more</div>
+        <ul><li><a href="the-game.html">the game</a></li><li><a href="leaders.html">leaders</a></li><li><a href="https://bowdoin.campusgroups.com/bowdoinai/home/" target="_blank" rel="noopener">join ↗</a></li></ul>
+      </div>
+      <div><div class="colhead">enlist</div>
+        <a class="btn btn-primary" style="box-shadow:4px 4px 0 #333" href="https://bowdoin.campusgroups.com/bowdoinai/home/" target="_blank" rel="noopener">JOIN ▸</a>
+      </div>
+    </div>
+    <div class="copyline">
+      <span>© 2026 AI IMPACT CLUB — ALL SYSTEMS NOMINAL</span>
+      <span>type: Archivo Black / JetBrains Mono</span>
+      <span>EOF<span class="blink">_</span></span>
+    </div>
+  </footer>
+</div>
+
+<div class="crt" aria-hidden="true"></div>
+<div class="cursor" aria-hidden="true"><span class="cur-box"></span></div>
+<script src="assets/terminal.js"></script>
+</body>
+</html>

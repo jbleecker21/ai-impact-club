@@ -1,0 +1,145 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Leaders — AI Impact Club</title>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=JetBrains+Mono:ital,wght@0,400;0,500;0,700;1,400&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="assets/terminal.css" />
+<style>
+  .roster{display:grid;grid-template-columns:repeat(3,1fr);border-left:1px solid var(--line);border-top:1px solid var(--line)}
+  .member{border-right:1px solid var(--line);border-bottom:1px solid var(--line);padding:24px 22px;display:flex;flex-direction:column;transition:background .12s steps(2)}
+  .member:hover{background:var(--panel)}
+  .avatar{width:100%;aspect-ratio:1;border:1px solid var(--line-2);background:
+      repeating-linear-gradient(135deg,rgba(255,255,255,.03) 0 2px,transparent 2px 9px),var(--panel);
+    display:grid;place-items:center;font-size:10px;color:var(--dimmer);letter-spacing:.16em;text-transform:uppercase}
+  .member .name{font-family:"Archivo Black";font-size:22px;color:var(--hi);margin-top:16px;line-height:1;letter-spacing:-.01em}
+  .member .role{font-size:11px;color:var(--dim);letter-spacing:.12em;text-transform:uppercase;margin-top:9px}
+  .member p{font-size:12.5px;color:var(--dim);margin-top:12px;flex:1;line-height:1.6}
+  .member .id{display:flex;justify-content:space-between;font-size:10.5px;color:var(--dimmer);letter-spacing:.08em;margin-top:14px;border-top:1px solid var(--line);padding-top:12px}
+  .join-row{border:1px solid var(--line);border-top:none;padding:30px;display:flex;justify-content:space-between;align-items:center;gap:20px;flex-wrap:wrap;background:var(--panel)}
+  .join-row h3{font-family:"Archivo Black";font-size:clamp(20px,3vw,32px);color:var(--hi);text-transform:uppercase;letter-spacing:-.01em}
+  .join-row p{font-size:13px;color:var(--dim);margin-top:8px;max-width:46ch}
+  @media(max-width:900px){.roster{grid-template-columns:repeat(2,1fr)}}
+  @media(max-width:600px){.roster{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<div class="shell">
+  <div class="statusbar" data-r>
+    <span>[ SYS ] aiclub.bowdoin.edu — /leaders</span>
+    <span>WHOAMI: the operators &nbsp;|&nbsp; ROSTER: active<span class="blink">_</span></span>
+    <span>2026 · BRUNSWICK ME</span>
+  </div>
+
+  <nav data-r style="animation-delay:.05s">
+    <a class="brand" href="index.html">
+      <div class="logo-slot">logo</div>
+      <div><b>AI IMPACT CLUB</b><div class="path">/usr/bowdoin/ai</div></div>
+    </a>
+    <div class="navlinks">
+      <a href="about.html">about</a>
+      <a href="news.html">news</a>
+      <a href="sessions.html">sessions</a>
+      <a href="ethical-blogs.html">blogs</a>
+      <a href="the-game.html">game</a>
+      <a href="leaders.html" class="active">leaders</a>
+    </div>
+    <a class="nav-join" href="https://bowdoin.campusgroups.com/bowdoinai/home/" target="_blank" rel="noopener">JOIN<span class="c">_</span></a>
+  </nav>
+
+  <main>
+    <section class="pagehead" data-r style="animation-delay:.1s">
+      <div class="ph-prompt">$ whoami <span class="cmd">--team</span><span class="cur"></span></div>
+      <h1 class="ph-title">THE<br/><span class="out">OPERATORS.</span></h1>
+      <p class="ph-sub"><span class="k">// </span>The students who run the meetings, pick the topics, write the essays, and keep the whole thing moving. Names and roles below are placeholders for now — the real roster loads soon.</p>
+    </section>
+
+    <div class="dir-head"><span>ls /leaders — active roster</span><span>placeholder profiles</span></div>
+
+    <div class="roster">
+      <div class="member">
+        <div class="avatar">photo</div>
+        <div class="name">Firstname Last</div>
+        <div class="role">Founder · President</div>
+        <p>One-line bio placeholder — what they study, why they started the club, and the corner of AI they can't stop thinking about.</p>
+        <div class="id"><span>uid://01</span><span>class of ’—</span></div>
+      </div>
+      <div class="member">
+        <div class="avatar">photo</div>
+        <div class="name">Firstname Last</div>
+        <div class="role">Vice President</div>
+        <p>One-line bio placeholder — background, major, and the thing they want every member to take away from a meeting.</p>
+        <div class="id"><span>uid://02</span><span>class of ’—</span></div>
+      </div>
+      <div class="member">
+        <div class="avatar">photo</div>
+        <div class="name">Jackson</div>
+        <div class="role">Ethics · Lead Writer</div>
+        <p>Writes the long-form ethics essays. One-line bio placeholder about the questions that keep the prose honest.</p>
+        <div class="id"><span>uid://03</span><span>class of ’—</span></div>
+      </div>
+      <div class="member">
+        <div class="avatar">photo</div>
+        <div class="name">Firstname Last</div>
+        <div class="role">News · Curation</div>
+        <p>Runs the feed and filters the week's AI news for signal. One-line bio placeholder goes here.</p>
+        <div class="id"><span>uid://04</span><span>class of ’—</span></div>
+      </div>
+      <div class="member">
+        <div class="avatar">photo</div>
+        <div class="name">Firstname Last</div>
+        <div class="role">Sessions · Decks</div>
+        <p>Builds and presents the slideshow sessions. One-line bio placeholder goes here.</p>
+        <div class="id"><span>uid://05</span><span>class of ’—</span></div>
+      </div>
+      <div class="member">
+        <div class="avatar">photo</div>
+        <div class="name">Firstname Last</div>
+        <div class="role">Outreach · Events</div>
+        <p>Keeps the club connected to the rest of campus. One-line bio placeholder goes here.</p>
+        <div class="id"><span>uid://06</span><span>class of ’—</span></div>
+      </div>
+    </div>
+    <div class="join-row">
+      <div>
+        <h3>Want a role?</h3>
+        <p>Leadership is how the club stays student-run. Join first — the rest follows.</p>
+      </div>
+      <a class="btn btn-primary" href="https://bowdoin.campusgroups.com/bowdoinai/home/" target="_blank" rel="noopener">▸ JOIN THE CLUB</a>
+    </div>
+  </main>
+
+  <footer>
+    <div class="foot">
+      <div>
+        <div class="logo-slot" style="margin-bottom:14px">logo</div>
+        <h4>AI IMPACT CLUB</h4>
+        <p>Educating &amp; preparing the Bowdoin community for the rise of artificial intelligence.</p>
+        <p style="margin-top:14px;color:var(--dimmer)">// Bowdoin College · Brunswick, Maine</p>
+      </div>
+      <div><div class="colhead">sections</div>
+        <ul><li><a href="about.html">about</a></li><li><a href="news.html">news</a></li><li><a href="sessions.html">sessions</a></li><li><a href="ethical-blogs.html">blogs</a></li></ul>
+      </div>
+      <div><div class="colhead">more</div>
+        <ul><li><a href="the-game.html">the game</a></li><li><a href="leaders.html">leaders</a></li><li><a href="https://bowdoin.campusgroups.com/bowdoinai/home/" target="_blank" rel="noopener">join ↗</a></li></ul>
+      </div>
+      <div><div class="colhead">enlist</div>
+        <a class="btn btn-primary" style="box-shadow:4px 4px 0 #333" href="https://bowdoin.campusgroups.com/bowdoinai/home/" target="_blank" rel="noopener">JOIN ▸</a>
+      </div>
+    </div>
+    <div class="copyline">
+      <span>© 2026 AI IMPACT CLUB — ALL SYSTEMS NOMINAL</span>
+      <span>type: Archivo Black / JetBrains Mono</span>
+      <span>EOF<span class="blink">_</span></span>
+    </div>
+  </footer>
+</div>
+
+<div class="crt" aria-hidden="true"></div>
+<div class="cursor" aria-hidden="true"><span class="cur-box"></span></div>
+<script src="assets/terminal.js"></script>
+</body>
+</html>

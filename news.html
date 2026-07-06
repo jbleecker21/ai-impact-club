@@ -1,0 +1,142 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>News — AI Impact Club</title>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=JetBrains+Mono:ital,wght@0,400;0,500;0,700;1,400&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="assets/terminal.css" />
+<style>
+  .feed{border-top:1px solid var(--line)}
+  .entry{display:grid;grid-template-columns:150px 1fr 130px;gap:24px;padding:26px 8px;
+    border-bottom:1px solid var(--line);align-items:baseline;transition:background .12s steps(2),padding .18s steps(3)}
+  .entry:hover{background:var(--panel);padding-left:22px}
+  .entry .meta{font-size:11px;color:var(--dim);letter-spacing:.06em}
+  .entry .meta .date{color:var(--fg);display:block;margin-bottom:8px}
+  .entry .meta .tag{display:inline-block;border:1px solid var(--line-2);padding:3px 8px;text-transform:uppercase;letter-spacing:.1em;font-size:10px}
+  .entry h3{font-family:"Archivo Black";font-size:clamp(20px,2.3vw,27px);color:var(--hi);line-height:1.05;letter-spacing:-.01em}
+  .entry:hover h3{text-decoration:underline;text-underline-offset:4px;text-decoration-thickness:2px}
+  .entry p{font-size:13.5px;color:var(--dim);margin-top:10px;line-height:1.6;max-width:64ch}
+  .entry .src{font-size:11px;color:var(--dimmer);margin-top:12px;letter-spacing:.04em}
+  .entry .go{text-align:right;font-size:11px;color:var(--dim);letter-spacing:.1em;text-transform:uppercase;white-space:nowrap}
+  .entry:hover .go .arw{transform:translate(3px,-3px);color:var(--hi)}
+  .entry.lead-story{grid-template-columns:1fr;background:var(--panel);border:1px solid var(--line);padding:34px 28px;margin-bottom:0}
+  .entry.lead-story h3{font-size:clamp(28px,4.4vw,52px);text-transform:uppercase}
+  .entry.lead-story .flag{font-size:11px;color:var(--hi);letter-spacing:.2em;text-transform:uppercase;margin-bottom:14px;display:flex;align-items:center;gap:8px}
+  .entry.lead-story .flag::before{content:"●";animation:blink 1.4s steps(1) infinite}
+  .note{font-size:11px;color:var(--dimmer);letter-spacing:.06em;padding:22px 0 0;text-align:center}
+  @media(max-width:760px){.entry{grid-template-columns:1fr;gap:10px}.entry .go{text-align:left}}
+</style>
+</head>
+<body>
+<div class="shell">
+  <div class="statusbar" data-r>
+    <span>[ SYS ] aiclub.bowdoin.edu — /news</span>
+    <span>FEED: live &nbsp;|&nbsp; FILTER: signal &gt; noise<span class="blink">_</span></span>
+    <span>2026 · BRUNSWICK ME</span>
+  </div>
+
+  <nav data-r style="animation-delay:.05s">
+    <a class="brand" href="index.html">
+      <div class="logo-slot">logo</div>
+      <div><b>AI IMPACT CLUB</b><div class="path">/usr/bowdoin/ai</div></div>
+    </a>
+    <div class="navlinks">
+      <a href="about.html">about</a>
+      <a href="news.html" class="active">news</a>
+      <a href="sessions.html">sessions</a>
+      <a href="ethical-blogs.html">blogs</a>
+      <a href="the-game.html">game</a>
+      <a href="leaders.html">leaders</a>
+    </div>
+    <a class="nav-join" href="https://bowdoin.campusgroups.com/bowdoinai/home/" target="_blank" rel="noopener">JOIN<span class="c">_</span></a>
+  </nav>
+
+  <main>
+    <section class="pagehead" data-r style="animation-delay:.1s">
+      <div class="ph-prompt">$ tail -f <span class="cmd">/news/feed</span><span class="cur"></span></div>
+      <h1 class="ph-title">SIGNAL,<br/><span class="out">NOT NOISE.</span></h1>
+      <p class="ph-sub"><span class="k">// </span>The AI news cycle is a firehose of hype, doom, and press releases. We read it so you don't have to — and pass along only what actually matters for how you'll learn, work, and think. Curated by the club, updated as it breaks.</p>
+    </section>
+
+    <div class="dir-head">
+      <span>ls /news — 7 entries</span>
+      <div class="filters">
+        <span class="pill on">all</span>
+        <span class="pill">models</span>
+        <span class="pill">policy</span>
+        <span class="pill">workforce</span>
+        <span class="pill">research</span>
+      </div>
+    </div>
+
+    <div class="feed">
+      <a class="entry lead-story" href="#">
+        <span class="flag">Top of the feed</span>
+        <h3>Placeholder: the one story every student should understand this week</h3>
+        <p>A short, plain-English breakdown goes here — what happened, why it isn't just hype, and the one thing it changes for someone graduating into this economy. The club writes these so the takeaway survives contact with reality.</p>
+        <div class="src">SOURCE: — · READ TIME: 4 MIN · TAGGED: MODELS, WORKFORCE</div>
+      </a>
+
+      <a class="entry" href="#">
+        <div class="meta"><span class="date">2026 · 07 · 02</span><span class="tag">models</span></div>
+        <div><h3>Placeholder headline about a new model release</h3><p>Two or three sentences translating the announcement out of marketing-speak into what it can and can't actually do for a student.</p><div class="src">SOURCE: —</div></div>
+        <div class="go">read <span class="arw">↗</span></div>
+      </a>
+      <a class="entry" href="#">
+        <div class="meta"><span class="date">2026 · 06 · 28</span><span class="tag">policy</span></div>
+        <div><h3>Placeholder headline about AI regulation or campus policy</h3><p>What the rule says, who it affects, and whether it changes anything for how you're allowed to use these tools in your coursework.</p><div class="src">SOURCE: —</div></div>
+        <div class="go">read <span class="arw">↗</span></div>
+      </a>
+      <a class="entry" href="#">
+        <div class="meta"><span class="date">2026 · 06 · 21</span><span class="tag">workforce</span></div>
+        <div><h3>Placeholder headline about jobs and automation data</h3><p>A number worth knowing, stripped of the doom framing, with a note on which skills are being repriced up and which down.</p><div class="src">SOURCE: —</div></div>
+        <div class="go">read <span class="arw">↗</span></div>
+      </a>
+      <a class="entry" href="#">
+        <div class="meta"><span class="date">2026 · 06 · 14</span><span class="tag">research</span></div>
+        <div><h3>Placeholder headline about a research paper worth reading</h3><p>The finding in one line, why it's interesting, and whether you should believe it yet.</p><div class="src">SOURCE: —</div></div>
+        <div class="go">read <span class="arw">↗</span></div>
+      </a>
+      <a class="entry" href="#">
+        <div class="meta"><span class="date">2026 · 06 · 07</span><span class="tag">models</span></div>
+        <div><h3>Placeholder headline about a tool students are actually using</h3><p>A practical note on a tool making the rounds on campus — what it's good for, where it quietly fails.</p><div class="src">SOURCE: —</div></div>
+        <div class="go">read <span class="arw">↗</span></div>
+      </a>
+    </div>
+    <p class="note">// end of feed — new entries append as the club publishes them.</p>
+  </main>
+
+  <footer>
+    <div class="foot">
+      <div>
+        <div class="logo-slot" style="margin-bottom:14px">logo</div>
+        <h4>AI IMPACT CLUB</h4>
+        <p>Educating &amp; preparing the Bowdoin community for the rise of artificial intelligence.</p>
+        <p style="margin-top:14px;color:var(--dimmer)">// Bowdoin College · Brunswick, Maine</p>
+      </div>
+      <div><div class="colhead">sections</div>
+        <ul><li><a href="about.html">about</a></li><li><a href="news.html">news</a></li><li><a href="sessions.html">sessions</a></li><li><a href="ethical-blogs.html">blogs</a></li></ul>
+      </div>
+      <div><div class="colhead">more</div>
+        <ul><li><a href="the-game.html">the game</a></li><li><a href="leaders.html">leaders</a></li><li><a href="https://bowdoin.campusgroups.com/bowdoinai/home/" target="_blank" rel="noopener">join ↗</a></li></ul>
+      </div>
+      <div><div class="colhead">enlist</div>
+        <a class="btn btn-primary" style="box-shadow:4px 4px 0 #333" href="https://bowdoin.campusgroups.com/bowdoinai/home/" target="_blank" rel="noopener">JOIN ▸</a>
+      </div>
+    </div>
+    <div class="copyline">
+      <span>© 2026 AI IMPACT CLUB — ALL SYSTEMS NOMINAL</span>
+      <span>type: Archivo Black / JetBrains Mono</span>
+      <span>EOF<span class="blink">_</span></span>
+    </div>
+  </footer>
+</div>
+
+<div class="crt" aria-hidden="true"></div>
+<div class="cursor" aria-hidden="true"><span class="cur-box"></span></div>
+<script src="assets/terminal.js"></script>
+</body>
+</html>

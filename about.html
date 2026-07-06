@@ -1,0 +1,148 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>About — AI Impact Club</title>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=JetBrains+Mono:ital,wght@0,400;0,500;0,700;1,400&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="assets/terminal.css" />
+<style>
+  .about-grid{display:grid;grid-template-columns:1fr 340px;border-top:1px solid var(--line)}
+  .manifesto{border-right:1px solid var(--line);padding:40px 30px 44px}
+  .manifesto p{font-size:17px;line-height:1.7;color:var(--fg);max-width:60ch;margin-bottom:22px}
+  .manifesto p .k{color:var(--dim)}
+  .manifesto p b{font-family:"Archivo Black";font-weight:400;color:var(--hi)}
+  .manifesto .lead{font-family:"Archivo Black";font-size:clamp(22px,2.6vw,30px);line-height:1.15;
+    letter-spacing:-.01em;color:var(--hi);text-transform:none;margin-bottom:28px}
+  .spec{padding:0}
+  .spec .row{border-bottom:1px solid var(--line);padding:18px 22px}
+  .spec .row:last-child{border-bottom:none}
+  .spec .lbl{font-size:10.5px;color:var(--dim);letter-spacing:.14em;text-transform:uppercase}
+  .spec .val{font-family:"Archivo Black";font-size:22px;color:var(--hi);margin-top:7px;line-height:1}
+  .spec .val small{font-family:"JetBrains Mono";font-weight:400;font-size:12px;color:var(--dim);letter-spacing:0;display:block;margin-top:6px}
+
+  .pillars{display:grid;grid-template-columns:repeat(3,1fr);border-left:1px solid var(--line);border-top:1px solid var(--line)}
+  .pillar{border-right:1px solid var(--line);border-bottom:1px solid var(--line);padding:26px 22px 24px;min-height:200px;display:flex;flex-direction:column;transition:background .12s steps(2)}
+  .pillar:hover{background:var(--panel)}
+  .pillar .no{font-size:11px;color:var(--dimmer);letter-spacing:.1em}
+  .pillar h3{font-family:"Archivo Black";font-size:24px;color:var(--hi);margin-top:12px;text-transform:uppercase;letter-spacing:-.01em}
+  .pillar p{font-size:13px;color:var(--dim);margin-top:12px;flex:1;line-height:1.6}
+
+  .cta-band{border:1px solid var(--line);margin:44px 0;padding:40px 30px;display:flex;
+    justify-content:space-between;align-items:center;gap:24px;flex-wrap:wrap;background:var(--panel)}
+  .cta-band h2{font-family:"Archivo Black";font-size:clamp(26px,4vw,44px);color:var(--hi);text-transform:uppercase;letter-spacing:-.02em;line-height:.95}
+  .cta-band p{color:var(--dim);font-size:13.5px;margin-top:10px;max-width:44ch}
+
+  @media(max-width:900px){.about-grid{grid-template-columns:1fr}.manifesto{border-right:none;border-bottom:1px solid var(--line)}.pillars{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<div class="shell">
+  <div class="statusbar" data-r>
+    <span>[ SYS ] aiclub.bowdoin.edu — /about</span>
+    <span>MEM: literacy · judgment · ethics &nbsp;|&nbsp; NET: online<span class="blink">_</span></span>
+    <span>2026 · BRUNSWICK ME</span>
+  </div>
+
+  <nav data-r style="animation-delay:.05s">
+    <a class="brand" href="index.html">
+      <div class="logo-slot">logo</div>
+      <div><b>AI IMPACT CLUB</b><div class="path">/usr/bowdoin/ai</div></div>
+    </a>
+    <div class="navlinks">
+      <a href="about.html" class="active">about</a>
+      <a href="news.html">news</a>
+      <a href="sessions.html">sessions</a>
+      <a href="ethical-blogs.html">blogs</a>
+      <a href="the-game.html">game</a>
+      <a href="leaders.html">leaders</a>
+    </div>
+    <a class="nav-join" href="https://bowdoin.campusgroups.com/bowdoinai/home/" target="_blank" rel="noopener">JOIN<span class="c">_</span></a>
+  </nav>
+
+  <main>
+    <section class="pagehead" data-r style="animation-delay:.1s">
+      <div class="ph-prompt">$ cat <span class="cmd">/about/mission.txt</span><span class="cur"></span></div>
+      <h1 class="ph-title">WHO&nbsp;WE<br/><span class="out">ARE.</span></h1>
+      <p class="ph-sub"><span class="k">// </span>A student club at Bowdoin College built for a single, urgent moment: artificial intelligence is reshaping how we learn, work, and think — and most people are meeting it with fear instead of fluency. We're here to change that.</p>
+    </section>
+
+    <div class="dir-head"><span>~/about — the record</span><span>read-only · updated 2026</span></div>
+
+    <div class="about-grid">
+      <div class="manifesto">
+        <p class="lead">We don't think AI is coming for you. We think it's a tool — and the people who learn to wield it will simply get further.</p>
+        <p><span class="k">// mission.</span> The AI Impact Club exists to <b>educate and prepare the Bowdoin community for the rise of artificial intelligence</b> — how to navigate it in future endeavors, how to think critically about it, and how to use it to get ahead rather than fall behind.</p>
+        <p><span class="k">// why now.</span> The tools changed faster than the syllabus. Employers already expect AI fluency, the ethics are genuinely unsettled, and the loudest voices in the room are usually selling something. Students deserve a place to sort signal from hype, together.</p>
+        <p><span class="k">// how.</span> We meet, we present, we argue, and we write. We break down the news that matters, track how the workforce is shifting under our feet, and take the ethics seriously enough to put them in writing. No hype. No doom. Just literacy and judgment.</p>
+      </div>
+      <aside class="spec">
+        <div class="row"><div class="lbl">Founded</div><div class="val">2026<small>Brunswick, Maine</small></div></div>
+        <div class="row"><div class="lbl">Cadence</div><div class="val">Weekly<small>sessions + discussion</small></div></div>
+        <div class="row"><div class="lbl">Membership</div><div class="val">Open<small>every Bowdoin student</small></div></div>
+        <div class="row"><div class="lbl">Cost</div><div class="val">$0<small>just show up</small></div></div>
+        <div class="row"><div class="lbl">Coverage</div><div class="val">News · Work · Ethics<small>the three lenses</small></div></div>
+      </aside>
+    </div>
+
+    <div class="dir-head" style="margin-top:44px"><span>ls /about/pillars</span><span>3 entries — what "preparing" means here</span></div>
+    <div class="pillars">
+      <div class="pillar">
+        <span class="no">01 / news</span>
+        <h3>Read it clearly</h3>
+        <p>We follow AI developments and filter them for signal, not hype — so you understand what actually changed this week, and what it means for you.</p>
+      </div>
+      <div class="pillar">
+        <span class="no">02 / workforce</span>
+        <h3>Work with it</h3>
+        <p>The job market is repricing skills in real time. We map where AI augments, where it replaces, and how to position yourself on the right side of that line.</p>
+      </div>
+      <div class="pillar">
+        <span class="no">03 / ethics</span>
+        <h3>Question it honestly</h3>
+        <p>Bias, labor, surveillance, authorship, truth. We write long-form essays on the hard questions instead of pretending they have easy answers.</p>
+      </div>
+    </div>
+
+    <div class="cta-band" data-r>
+      <div>
+        <h2>Get ahead, not left behind.</h2>
+        <p>Membership is open, free, and takes about thirty seconds. Come argue with us.</p>
+      </div>
+      <a class="btn btn-primary" href="https://bowdoin.campusgroups.com/bowdoinai/home/" target="_blank" rel="noopener">▸ JOIN THE CLUB</a>
+    </div>
+  </main>
+
+  <footer>
+    <div class="foot">
+      <div>
+        <div class="logo-slot" style="margin-bottom:14px">logo</div>
+        <h4>AI IMPACT CLUB</h4>
+        <p>Educating &amp; preparing the Bowdoin community for the rise of artificial intelligence.</p>
+        <p style="margin-top:14px;color:var(--dimmer)">// Bowdoin College · Brunswick, Maine</p>
+      </div>
+      <div><div class="colhead">sections</div>
+        <ul><li><a href="about.html">about</a></li><li><a href="news.html">news</a></li><li><a href="sessions.html">sessions</a></li><li><a href="ethical-blogs.html">blogs</a></li></ul>
+      </div>
+      <div><div class="colhead">more</div>
+        <ul><li><a href="the-game.html">the game</a></li><li><a href="leaders.html">leaders</a></li><li><a href="https://bowdoin.campusgroups.com/bowdoinai/home/" target="_blank" rel="noopener">join ↗</a></li></ul>
+      </div>
+      <div><div class="colhead">enlist</div>
+        <a class="btn btn-primary" style="box-shadow:4px 4px 0 #333" href="https://bowdoin.campusgroups.com/bowdoinai/home/" target="_blank" rel="noopener">JOIN ▸</a>
+      </div>
+    </div>
+    <div class="copyline">
+      <span>© 2026 AI IMPACT CLUB — ALL SYSTEMS NOMINAL</span>
+      <span>type: Archivo Black / JetBrains Mono</span>
+      <span>EOF<span class="blink">_</span></span>
+    </div>
+  </footer>
+</div>
+
+<div class="crt" aria-hidden="true"></div>
+<div class="cursor" aria-hidden="true"><span class="cur-box"></span></div>
+<script src="assets/terminal.js"></script>
+</body>
+</html>

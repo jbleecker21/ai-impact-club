@@ -1,0 +1,135 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>The Game — AI Impact Club</title>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=JetBrains+Mono:ital,wght@0,400;0,500;0,700;1,400&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="assets/terminal.css" />
+<style>
+  .stage{border:1px solid var(--line);margin-top:0;background:var(--panel);position:relative;overflow:hidden}
+  .stage .banner{border-bottom:1px solid var(--line);padding:9px 18px;font-size:11px;color:var(--dim);letter-spacing:.12em;text-transform:uppercase;display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px}
+  .stage .banner .live{color:var(--hi)}
+  .stage .banner .live::before{content:"● ";animation:blink 1.4s steps(1) infinite}
+  .stage-body{padding:60px 30px;display:grid;grid-template-columns:1fr auto;gap:40px;align-items:center}
+  .stage h1{font-family:"Archivo Black";font-size:clamp(56px,12vw,150px);line-height:.82;color:var(--hi);text-transform:uppercase;letter-spacing:-.04em}
+  .stage h1 .out{-webkit-text-stroke:2px var(--fg);color:transparent;display:block}
+  .stage .lede{margin-top:24px;max-width:52ch;color:var(--fg);font-size:16px;line-height:1.7}
+  .stage .lede .k{color:var(--dim)}
+  .progress{margin-top:30px;max-width:460px}
+  .progress .track{height:16px;border:1px solid var(--line-2);display:flex;padding:2px;gap:2px}
+  .progress .track i{background:var(--fg);flex:0 0 auto;width:calc(6.6% - 2px)}
+  .progress .track i.off{background:transparent;border:1px solid var(--line)}
+  .progress .lbl{display:flex;justify-content:space-between;font-size:11px;color:var(--dim);margin-top:10px;letter-spacing:.06em}
+  .stage .actions{margin-top:30px;display:flex;gap:14px;flex-wrap:wrap;align-items:center}
+  pre.ascii{font-size:13px;line-height:1.15;color:var(--dimmer);white-space:pre;letter-spacing:0;user-select:none}
+
+  .teasers{display:grid;grid-template-columns:repeat(3,1fr);border-left:1px solid var(--line);border-top:1px solid var(--line);margin-top:44px}
+  .teaser{border-right:1px solid var(--line);border-bottom:1px solid var(--line);padding:24px 22px;min-height:170px;display:flex;flex-direction:column}
+  .teaser .no{font-size:11px;color:var(--dimmer);letter-spacing:.1em}
+  .teaser h3{font-family:"Archivo Black";font-size:19px;color:var(--hi);margin-top:12px;text-transform:none;letter-spacing:-.01em}
+  .teaser p{font-size:12.5px;color:var(--dim);margin-top:10px;line-height:1.6}
+  .qmark{position:absolute;right:-2%;top:50%;transform:translateY(-50%);font-family:"Archivo Black";
+    font-size:44vh;line-height:1;color:transparent;-webkit-text-stroke:1px var(--line-2);opacity:.5;pointer-events:none;user-select:none;z-index:0}
+  .stage-body > *{position:relative;z-index:1}
+  @media(max-width:820px){.stage-body{grid-template-columns:1fr}pre.ascii{display:none}.teasers{grid-template-columns:1fr}.qmark{display:none}}
+</style>
+</head>
+<body>
+<div class="shell">
+  <div class="statusbar" data-r>
+    <span>[ SYS ] aiclub.bowdoin.edu — /the-game</span>
+    <span>PROC: the-game &nbsp;|&nbsp; STATE: compiling<span class="blink">_</span></span>
+    <span>2026 · BRUNSWICK ME</span>
+  </div>
+
+  <nav data-r style="animation-delay:.05s">
+    <a class="brand" href="index.html">
+      <div class="logo-slot">logo</div>
+      <div><b>AI IMPACT CLUB</b><div class="path">/usr/bowdoin/ai</div></div>
+    </a>
+    <div class="navlinks">
+      <a href="about.html">about</a>
+      <a href="news.html">news</a>
+      <a href="sessions.html">sessions</a>
+      <a href="ethical-blogs.html">blogs</a>
+      <a href="the-game.html" class="active">game</a>
+      <a href="leaders.html">leaders</a>
+    </div>
+    <a class="nav-join" href="https://bowdoin.campusgroups.com/bowdoinai/home/" target="_blank" rel="noopener">JOIN<span class="c">_</span></a>
+  </nav>
+
+  <main>
+    <section class="pagehead" data-r style="animation-delay:.1s;border-bottom:none">
+      <div class="ph-prompt">$ ./the-game <span class="cmd">--launch</span><span class="cur"></span></div>
+      <p class="ph-sub" style="margin-top:8px"><span class="k">// </span>Status: not yet. And that's on purpose.</p>
+    </section>
+
+    <section class="stage" data-r>
+      <div class="banner"><span>proc // the-game</span><span class="live">COMPILING — DO NOT REFRESH</span></div>
+      <div class="stage-body">
+        <div class="qmark" aria-hidden="true">?</div>
+        <div>
+          <h1>THE<span class="out">GAME</span></h1>
+          <p class="lede"><span class="k">// build in progress.</span> We're making something you <em>play</em>, not just read — a hands-on way to feel how these systems reason, where they break, and why that matters. It's the club's mission turned into a mechanic. It ships when it's genuinely good, and not one release candidate before.</p>
+          <div class="progress">
+            <div class="track"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i class="off"></i><i class="off"></i><i class="off"></i><i class="off"></i><i class="off"></i></div>
+            <div class="lbl"><span>assembling mechanics…</span><span>ETA: 2026</span></div>
+          </div>
+          <div class="actions">
+            <a class="btn btn-primary" href="https://bowdoin.campusgroups.com/bowdoinai/home/" target="_blank" rel="noopener">▸ JOIN &amp; GET NOTIFIED</a>
+            <a class="btn btn-ghost" href="index.html">← back to base</a>
+          </div>
+        </div>
+        <pre class="ascii">  ┌─────────────────┐
+  │  ▓▓░░   ?   ░░▓▓ │
+  │  ░░   [ AI ]   ░ │
+  │  ▓▓░░   ▶   ░░▓▓ │
+  │                 │
+  │  LOADING LVL 00 │
+  └─────────────────┘
+   [ ██████░░░░░░░░ ]</pre>
+      </div>
+    </section>
+
+    <div class="dir-head" style="margin-top:44px"><span>cat /the-game/spec — provisional</span><span>subject to change · that's the fun</span></div>
+    <div class="teasers">
+      <div class="teaser"><span class="no">01 / feel</span><h3>Play, don't read</h3><p>The point is intuition. You'll make calls, watch a model respond, and learn where your instincts were right — and where they weren't.</p></div>
+      <div class="teaser"><span class="no">02 / stakes</span><h3>Where it breaks</h3><p>The interesting part of AI is its failure modes. The game is built around them — bias, overconfidence, the confident wrong answer.</p></div>
+      <div class="teaser"><span class="no">03 / together</span><h3>Made to argue about</h3><p>Like everything the club does, it's a conversation starter. Expect to disagree with a friend about what just happened.</p></div>
+    </div>
+  </main>
+
+  <footer>
+    <div class="foot">
+      <div>
+        <div class="logo-slot" style="margin-bottom:14px">logo</div>
+        <h4>AI IMPACT CLUB</h4>
+        <p>Educating &amp; preparing the Bowdoin community for the rise of artificial intelligence.</p>
+        <p style="margin-top:14px;color:var(--dimmer)">// Bowdoin College · Brunswick, Maine</p>
+      </div>
+      <div><div class="colhead">sections</div>
+        <ul><li><a href="about.html">about</a></li><li><a href="news.html">news</a></li><li><a href="sessions.html">sessions</a></li><li><a href="ethical-blogs.html">blogs</a></li></ul>
+      </div>
+      <div><div class="colhead">more</div>
+        <ul><li><a href="the-game.html">the game</a></li><li><a href="leaders.html">leaders</a></li><li><a href="https://bowdoin.campusgroups.com/bowdoinai/home/" target="_blank" rel="noopener">join ↗</a></li></ul>
+      </div>
+      <div><div class="colhead">enlist</div>
+        <a class="btn btn-primary" style="box-shadow:4px 4px 0 #333" href="https://bowdoin.campusgroups.com/bowdoinai/home/" target="_blank" rel="noopener">JOIN ▸</a>
+      </div>
+    </div>
+    <div class="copyline">
+      <span>© 2026 AI IMPACT CLUB — ALL SYSTEMS NOMINAL</span>
+      <span>type: Archivo Black / JetBrains Mono</span>
+      <span>EOF<span class="blink">_</span></span>
+    </div>
+  </footer>
+</div>
+
+<div class="crt" aria-hidden="true"></div>
+<div class="cursor" aria-hidden="true"><span class="cur-box"></span></div>
+<script src="assets/terminal.js"></script>
+</body>
+</html>
